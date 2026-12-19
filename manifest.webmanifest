@@ -1,6 +1,6 @@
 {
-  "name": "Pocket ID 3",
-  "short_name": "Pocket ID 3",
+  "name": "France Identité",
+  "short_name": "France Identité",
   "description": "Un portefeuille personnel pour ranger ses documents sur son téléphone.",
   "start_url": "./",
   "scope": "./",
